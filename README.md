@@ -12,12 +12,13 @@ Welcome to the official GitHub repository for **Excel Tools for Gamers**! Here y
 
 Browse the folders above to find tools for your specific emulator or frontend:
 
-* **`/ES-DE`** – Tools for managing EmulationStation Desktop Edition configurations and alternative emulators.
-* **`/MAME`** – Utilities for managing MAME settings and video options.
-* **`/RetroArch`** – Tools for RetroArch playlists, thumbnails, and configuration management.
-* **`/RetroBat`** – Storage linkers, ROM scanners, and setup utilities for RetroBat.
-* **`/ScummVM`** – Tools for organizing and managing ScummVM game libraries.
+* **`/ES-DE`** – [Pending] Tools for managing EmulationStation Desktop Edition configurations and alternative emulators.
+* **`/MAME`** – [Pending] Utilities for managing MAME settings and video options.
+* **`/RetroArch`** – [Pending] Tools for RetroArch playlists, thumbnails, and configuration management.
+* **`/RetroBat`** – [Pending] Storage linkers, ROM scanners, and setup utilities for RetroBat.
+* **`/ScummVM`** – [Pending] Tools for organizing and managing ScummVM game libraries.
 * **`/SeleniumVBA`** – Web scraping tools and templates powered by SeleniumVBA (e.g., LibRetro thumbnail scrapers).
+* **`/RetroArch-Thumbnails-Scraper-Update`** – RetroArch Web scraping tools and templates powered by SeleniumVBA (GitHub-RetroArch).
 
 ---
 
