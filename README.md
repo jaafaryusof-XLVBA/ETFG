@@ -14,11 +14,11 @@ Browse the folders above to find tools for your specific emulator or frontend:
 
 * **`/ES-DE`** – [Pending] Tools for managing EmulationStation Desktop Edition configurations and alternative emulators.
 * **`/MAME`** – [Pending] Utilities for managing MAME settings and video options.
-* **`/RetroArch`** – [Pending] Tools for RetroArch playlists, thumbnails, and configuration management.
 * **`/RetroBat`** – [Pending] Storage linkers, ROM scanners, and setup utilities for RetroBat.
 * **`/ScummVM`** – [Pending] Tools for organizing and managing ScummVM game libraries.
 * **`/SeleniumVBA`** – Web scraping tools and templates powered by SeleniumVBA (e.g., LibRetro thumbnail scrapers).
-* **`/RetroArch-Thumbnails-Scraper-Update`** – RetroArch Web scraping tools and templates powered by SeleniumVBA (GitHub-RetroArch).
+* **`/RetroArch-Thumbnails-Scraper-Updates`** – Thumbnails web scraping tools 'RetroArch Playlist base' powered by ExcelVBA, SeleniumVBA (GitHub).
+* **`/LibRetro--Thumbnails-Scraper-Updates`** – Thumbnails web scraping tools 'All systems base' powered by ExcelVBA, SeleniumVBA (GitHub).
 
 ---
 
