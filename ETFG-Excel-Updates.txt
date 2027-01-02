@@ -1,3 +1,3 @@
 # Format: Tool Name | Version | Download URL
-RetroArch Thumbnails Scraper | 5.0 | https://github.com/jaafaryusof-XLVBA/ETFG/tree/main/RetroArch-Thumbnails-Scraper-Updates
+RetroArch Thumbnails Scraper | 4.0.1 | https://github.com/jaafaryusof-XLVBA/ETFG/tree/main/RetroArch-Thumbnails-Scraper-Updates
 LibRetro-Thumbnails-Scraper | 4.0.6 | https://github.com/jaafaryusof-XLVBA/ETFG/tree/main/LibRetro-Thumbnails-Scraper-Updates
