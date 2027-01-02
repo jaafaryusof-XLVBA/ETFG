@@ -7,4 +7,4 @@
 ### VBA & Under-the-Hood Improvements
 * **Streamlined Artwork Sync (`SyncArtWork`):** Replaced `SyncDataValidation` with `SyncArtWork`, writing extracted category folder names directly to `Named_Art` without Data Validation overhead.
 * **Cleaner Macro Execution:** Removed the obsolete `Application.Ready` dropdown guard clause since category selection is now button-driven.
-* **Updated Auto-Updater:** Pointed the built-in `CheckForUpdate` routine to the new `RetroArch Thumbnails Scraper` entry and `RetroArch-Thumbnails-Scraper-Update` repository folder.
+* **Updated Auto-Updater:** Pointed the built-in `CheckForUpdate` routine to the new `RetroArch Thumbnails Scraper` entry and `RetroArch-Thumbnails-Scraper-Updates` repository folder.
