@@ -17,8 +17,8 @@ Browse the folders above to find tools for your specific emulator or frontend:
 * **`/RetroBat`** – [Pending] Storage linkers, ROM scanners, and setup utilities for RetroBat.
 * **`/ScummVM`** – [Pending] Tools for organizing and managing ScummVM game libraries.
 * **`/SeleniumVBA`** – Web scraping tools and templates powered by SeleniumVBA (e.g., LibRetro thumbnail scrapers).
-* **`/RetroArch-Thumbnails-Scraper-Updates`** – Thumbnails web scraping tools 'RetroArch Playlist base' powered by ExcelVBA, SeleniumVBA (GitHub).
-* **`/LibRetro--Thumbnails-Scraper-Updates`** – Thumbnails web scraping tools 'All systems base' powered by ExcelVBA, SeleniumVBA (GitHub).
+* **`/RetroArch-Thumbnails-Scraper-Updates`** – Web scraping tools 'RetroArch Playlist base' powered by ExcelVBA, SeleniumVBA (GitHub).
+* **`/LibRetro--Thumbnails-Scraper-Updates`** – Web scraping tools 'All systems base' powered by ExcelVBA, SeleniumVBA (GitHub).
 
 ---
 
